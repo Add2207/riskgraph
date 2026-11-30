@@ -94,3 +94,6 @@ Rows are rejected (and counted by reason) for: missing `request_id`, duplicate `
 pytest -q
 ```
 Covers OWASP parsing, CWE mapping, normalisation, validation/dedup, incremental extraction, loader ordering/chunking, MERGE-only Cypher and RDF CWE links. CI runs them on every push.
+
+## Graph view
+![RiskGraph in Neo4j](docs/graph.png)
